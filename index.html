@@ -41,6 +41,7 @@ textarea{width:100%;min-height:200px;resize:vertical;background:var(--bg);color:
 .msg.err{color:#c0392b}
 label{display:inline-flex;align-items:center;gap:6px;font-size:.95rem}
 input[type=number]{width:70px;padding:6px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);font:inherit}
+a{color:var(--accent);text-underline-offset:3px}
 footer{margin-top:40px;color:var(--muted);font-size:.9rem}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -48,7 +49,7 @@ footer{margin-top:40px;color:var(--muted);font-size:.9rem}
 <body>
 <main class="wrap">
   <h1>ToolColabs</h1>
-  <p class="lead">Small tools that run in your browser. Nothing you type is uploaded or stored.</p>
+  <p class="lead">Small tools that run in your browser. Nothing you type is uploaded or stored. Bookmark <a href="https://toolcolabs.com/">ToolColabs</a> to come back any time.</p>
 
   <nav role="tablist" aria-label="Tools">
     <button role="tab" id="t-words" aria-selected="true" aria-controls="p-words">Word counter</button>
@@ -90,7 +91,7 @@ footer{margin-top:40px;color:var(--muted);font-size:.9rem}
     <div class="msg" id="pMsg" role="status"></div>
   </section>
 
-  <footer>Free to use. Built with plain HTML, CSS and JavaScript.</footer>
+  <footer>Free to use. Built with plain HTML, CSS and JavaScript.<br><a href="https://toolcolabs.com/">ToolColabs home</a></footer>
 </main>
 
 <script>
